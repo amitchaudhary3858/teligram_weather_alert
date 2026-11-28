@@ -1,0 +1,9 @@
+# Local environment secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Runtime state
+state.json
