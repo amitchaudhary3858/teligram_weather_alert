@@ -1,6 +1,6 @@
 {
-  "upcoming_alert_key": "2026-12-30-13-00",
-  "rain_observed": true,
-  "dry_checks": 1,
+  "upcoming_alert_key": null,
+  "rain_observed": false,
+  "dry_checks": 0,
   "heavy_alert_key": null
 }
